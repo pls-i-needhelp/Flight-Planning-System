@@ -1,0 +1,14 @@
+
+Fewest Flights + Earliest Arrival:
+Flight 108: City 1 -> City 7 (Dep: 800, Arr: 950, Fare: $1000)
+Total fare: $1000
+
+Cheapest Route:
+Flight 114: City 1 -> City 8 (Dep: 100, Arr: 130, Fare: $20)
+Flight 115: City 8 -> City 9 (Dep: 150, Arr: 180, Fare: $20)
+Flight 116: City 9 -> City 7 (Dep: 200, Arr: 230, Fare: $20)
+Total fare: $60
+
+Fewest Flights + Cheapest:
+Flight 109: City 1 -> City 7 (Dep: 850, Arr: 990, Fare: $900)
+Total fare: $900
